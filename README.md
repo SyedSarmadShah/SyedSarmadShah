@@ -27,7 +27,7 @@ My goal is to develop innovative projects that solve problems efficiently while 
 - Languages: Python, C++, JavaScript
 - AI / CV: OpenCV, NumPy, PyTorch / TensorFlow, scikit-learn
 - Web: React, HTML, CSS, REST APIs
-- Tools: Git, Docker, Linux, VS Code
+- Tools: Git, Linux, VS Code
 
 ---
 
@@ -60,7 +60,7 @@ Curated C++ solutions for interview problems.
 ---
 
 ## Education
-- BSc Computer Science | HITEC University Taxila Cantt, expected 2026
+- Bachelors of Computer Science | HITEC University Taxila Cantt, expected 2026
 - Relevant coursework: Machine Learning, Computer Vision, Data Structures and Algorithms
 
 ## Open to
@@ -71,15 +71,6 @@ Curated C++ solutions for interview problems.
 - Email: syedsarmadshah2225@gmail.com
 - LinkedIn: https://www.linkedin.com/in/syed-sarmad-shah2225
 - GitHub: https://github.com/SyedSarmadShah
-
----
-
-## Quick checklist to make your GitHub look professional
-- Profile: professional photo, location, education/status, LinkedIn and resume link, pin 4-6 best repos.
-- Repo READMEs: elevator pitch, screenshot or GIF, features, tech stack, install/run steps, usage example, license.
-- Add CONTRIBUTING.md, ISSUE_TEMPLATE, PR_TEMPLATE for mature repos.
-- Show CI badges, demo GIFs, and small reproducible examples (scripts or sample data).
-- Keep commits descriptive and include small tests where feasible.
 
 ---
 
