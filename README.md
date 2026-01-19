@@ -37,25 +37,25 @@ My goal is to develop innovative projects that solve problems efficiently while 
 Real-time face recognition-based attendance system using Python and OpenCV.
 - Tech: OpenCV, face embeddings, Python
 - Highlights: Real-time webcam demo, automated attendance CSV export, accuracy tuning.
-- Repo: [Add repo link]
+- Repo: https://github.com/SyedSarmadShah/face-attendance-system
 
 ### Land Use and Land Cover Classification
 Satellite image classification with CNNs and transfer learning.
 - Tech: PyTorch, data augmentation, remote-sensing preprocessing
 - Highlights: High multi-class accuracy, visualization, reproducible training scripts.
-- Repo: [Add repo link]
+- Repo: https://github.com/SyedSarmadShah/terraclassifier
 
 ### HIT Inventory Management System
 Web-based inventory management with a responsive UI.
 - Tech: React, REST API, MongoDB (or your stack)
 - Highlights: Authentication, CRUD workflows, deployment-ready.
-- Repo: [Add repo link]
+- Repo: https://github.com/SyedSarmadShah/HIT-inventory-system
 
 ### DSA Practice
 Curated C++ solutions for interview problems.
 - Tech: C++
 - Highlights: Well-commented solutions, time and space analysis, categorized topics.
-- Repo: [Add repo link]
+- Repo: https://github.com/SyedSarmadShah/DSA-Practice
 
 ---
 
